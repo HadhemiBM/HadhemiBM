@@ -13,18 +13,7 @@ I specialize in web and mobile development, with experience across frontend and 
 - 🎨 Interested in UI/UX Design and creating intuitive user experiences.
 - 🌱 Always learning and exploring new technologies.
 
----
 
-### 🚀 Featured Projects
-
-Here are some areas I've explored through my projects:
-
-- **BidFlick** – A mobile auction and e-commerce application featuring real-time chat, Stripe payments, and blockchain-based security.
-- **Persista** – A responsive digital solutions website built with Next.js.
-- **Real Estate Platform** – A web application for property management, user subscriptions, and property discovery.
-- **Deville Signature** – Frontend development for a real estate platform.
-
----
 
 ### 📊 GitHub Statistics
 
