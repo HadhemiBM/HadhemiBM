@@ -47,10 +47,10 @@ I'm always open to connecting with developers, collaborating on interesting proj
   <a href="https://www.linkedin.com/in/HadhemiBM/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:ben.manssour.hadhemi@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="YOUR_PORTFOLIO_URL">
+  <a href="www.linkedin.com/in/hadhemi-ben-mansour-0241701a5">
     <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
